@@ -12,7 +12,7 @@
         android:autofillHints=""
         android:ems="10"
         android:hint="@string/enter_flag"
-        android:inputType="textPersonName"
+        android:inputType="textPersonName|textNoSuggestions"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/button45"
         app:layout_constraintHorizontal_bias="0.357"

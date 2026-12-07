@@ -18,7 +18,7 @@ import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.FirebaseDatabase
 import com.google.firebase.database.ValueEventListener
 
-class FlagEightLoginActivity : AppCompatActivity() {
+class FlagEightLoginActivity : SecureBaseActivity() {
     var click = 0
     var database = FirebaseDatabase.getInstance().reference
     var childRef = database.child("/aws")
